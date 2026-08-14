@@ -1,8 +1,8 @@
 class Kiyoctl < Formula
   desc "Control Razer Kiyo Pro and UVC webcam settings from the command-line"
   homepage "https://github.com/asm0dey/kiyoctl"
-  url "https://github.com/asm0dey/kiyoctl/releases/download/v0.1.1/kiyoctl-v0.1.1-macos-universal.tar.gz"
-  sha256 "881598933dfc67acdedd372b3a9a972e43806ea3379fcc92059ba4a7af1d3f48"
+  url "https://github.com/asm0dey/kiyoctl/releases/download/v0.2.0/kiyoctl-v0.2.0-macos-universal.tar.gz"
+  sha256 "79a45b4553211a963e1c7f15eac5b8e63e2fb9b3f7e4a783fa174f9d6f33becb"
   license "MIT"
 
   depends_on :macos
