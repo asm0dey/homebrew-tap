@@ -9,7 +9,7 @@ class Kiyoctl < Formula
 
   def install
     bin.install "kiyoctl"
-    # Absent from tarballs before 0.1.2.
+    # Absent from tarballs before 0.2.0.
     man1.install Dir["man1/*.1"]
   end
 
